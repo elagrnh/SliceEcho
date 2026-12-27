@@ -1,0 +1,41 @@
+{
+  "name": "SliceEcho",
+  "accent": "#ffb76c",
+  "domain": "05   /   CT   +   IMAGING",
+  "title": "How many angles does it take to rebuild a slice?|برای بازسازی یک برش به چند زاویه نیاز داریم؟",
+  "metrics": [
+    "Projection angles|تعداد زاویه‌ها",
+    "Detector bins|خانه‌های آشکارساز",
+    "Image RMSE|خطای تصویر (RMSE)"
+  ],
+  "controls": {
+    "views": [
+      "View count|تعداد نماها",
+      6,
+      120,
+      3,
+      "×"
+    ],
+    "noise": [
+      "Noise × 0.1|نویز × ۰٫۱",
+      0,
+      30,
+      1,
+      "σ"
+    ],
+    "ramp": [
+      "Sharpness|وضوح لبه‌ها",
+      0,
+      100,
+      5,
+      "%"
+    ]
+  },
+  "hint": "Try 9 views, then 108. Follow the streaks around the small bright circle and compare reconstruction error.|اول ۹ نما و بعد ۱۰۸ نما را امتحان کن. به رگه‌های اطراف دایرهٔ روشن کوچک و تغییر خطای تصویر دقت کن.",
+  "charts": [
+    "Reference phantom|فانتوم مرجع",
+    "Reconstruction|تصویر بازسازی‌شده",
+    "Sinogram|سینوگرام"
+  ],
+  "extra": "Parallel rays pass through a set of mathematical ellipses. Display intensities are clipped. Error uses the full reconstruction.|پرتوهای موازی از بیضی‌های ریاضی می‌گذرند. فقط برای نمایش، شدت‌ها محدود شده‌اند و خطا از تصویر کامل محاسبه می‌شود."
+}
